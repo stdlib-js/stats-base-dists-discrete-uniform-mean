@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-11-30)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`8e8a7c1`](https://github.com/stdlib-js/stdlib/commit/8e8a7c1ae851f3c3cb9039eee90a4181958d8255) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/mean` [(#16988)](https://github.com/stdlib-js/stdlib/pull/16988) _(by Razeen Shaheed)_
 -   [`bbb9734`](https://github.com/stdlib-js/stdlib/commit/bbb9734179b2c4305308bccbe5afdee342a12cea) - **test:** migrate `stats/base/dists/discrete-uniform/mean` to ULP-based assertions [(#15071)](https://github.com/stdlib-js/stdlib/pull/15071) _(by Philipp Burckhardt)_
 -   [`fd2d15a`](https://github.com/stdlib-js/stdlib/commit/fd2d15ac502fd4ecbb5e5a92b88f223a035c6917) - **chore:** update keywords [(#13496)](https://github.com/stdlib-js/stdlib/pull/13496) _(by Philipp Burckhardt)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -30,10 +31,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
